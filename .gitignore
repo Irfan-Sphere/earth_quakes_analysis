@@ -1,0 +1,27 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter and logs
+.ipynb_checkpoints/
+*.log
+
+# Generated plot outputs (uncomment if you don't want images committed)
+# raw_earthquakes_map.png
+# dbscan_earthquake_clusters.png
